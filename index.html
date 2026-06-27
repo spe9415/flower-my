@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>순회학급 가정통신문</title>
+    <style>
+        /* 모바일 화면 맞춤 기초 디자인 */
+        body {
+            font-family: 'Malgun Gothic', sans-serif;
+            background-color: #f4f6f9;
+            margin: 0;
+            padding: 15px;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        /* 알림장 전체 카드 */
+        .container {
+            background-color: #ffffff;
+            border-radius: 15px;
+            padding: 20px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+            max-width: 480px;
+            margin: 0 auto;
+        }
+
+        /* 상단 타이틀 */
+        .header {
+            text-align: center;
+            border-bottom: 2px dashed #ff914d;
+            padding-bottom: 15px;
+            margin-bottom: 20px;
+        }
+
+        .header h1 {
+            font-size: 24px;
+            color: #ff914d;
+            margin: 0 0 5px 0;
+        }
+
+        .header p {
+            font-size: 14px;
+            color: #777;
+            margin: 0;
+        }
+
+        /* 중요 안내 구역 */
+        .notice-box {
+            background-color: #fff3cd;
+            border-left: 5px solid #ffc107;
+            padding: 12px;
+            border-radius: 4px;
+            font-weight: bold;
+            font-size: 16px;
+            margin-bottom: 20px;
+        }
+
+        /* 주요 내용 항목 */
+        .section {
+            margin-bottom: 25px;
+        }
+
+        .section-title {
+            font-size: 18px;
+            color: #2c3e50;
+            border-left: 4px solid #ff914d;
+            padding-left: 8px;
+            margin-bottom: 10px;
+            font-weight: bold;
+        }
+
+        .content-list {
+            list-style: none;
+            padding-left: 5px;
+            margin: 0;
+        }
+
+        .content-list li {
+            font-size: 16px;
+            margin-bottom: 10px;
+            position: relative;
+            padding-left: 15px;
+        }
+
+        .content-list li::before {
+            content: "•";
+            color: #ff914d;
+            font-weight: bold;
+            display: inline-block; 
+            width: 1em;
+            margin-left: -1em;
+        }
+
+        /* 하단 강조 문구 */
+        .footer {
+            text-align: center;
+            background-color: #f8f9fa;
+            padding: 15px;
+            border-radius: 10px;
+            font-size: 15px;
+            font-weight: bold;
+            color: #555;
+            margin-top: 20px;
+        }
+
+        /* 확인 버튼 (학부모 심리적 안정을 위한 요소) */
+        .btn-confirm {
+            display: block;
+            width: 100%;
+            background-color: #ff914d;
+            color: white;
+            text-align: center;
+            padding: 12px 0;
+            border-radius: 8px;
+            font-size: 16px;
+            font-weight: bold;
+            text-decoration: none;
+            margin-top: 20px;
+            border: none;
+            cursor: pointer;
+        }
+        
+        .btn-confirm:active {
+            background-color: #e07b38;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <!-- 상단 헤더 -->
+    <div class="header">
+        <h1>고등학교 3학년 순회학급</h1>
+        <p>오늘의 알림장 및 가정통신문</p>
+    </div>
+
+    <!-- 중요 공지 -->
+    <div class="notice-box">
+        💡 꼭 확인해 주세요!
+    </div>
+
+    <!-- 수업 안내 -->
+    <div class="section">
+        <div class="section-title">📅 이번 주 방문 수업 안내</div>
+        <ul class="content-list">
+            <li><strong>수업 일시:</strong> 0월 0일(요일) 0시</li>
+            <li>우리 아이의 컨디션에 맞춰 편안하고 안전한 환경에서 수업을 진행합니다.</li>
+            <li>수업 전 아이가 편안한 옷을 입을 수 있도록 도와주세요.</li>
+        </ul>
+    </div>
+
+    <!-- 준비물 및 협조사항 -->
+    <div class="section">
+        <div class="section-title">🎒 준비해 주세요</div>
+        <ul class="content-list">
+            <li>교과서 및 오늘 활동할 필기구</li>
+            <li>아이가 좋아하는 간식이나 개인 보조공학기기가 있다면 미리 꺼내어 주세요.</li>
+        </ul>
+    </div>
+
+    <!-- 학교 소식 -->
+    <div class="section">
+        <div class="section-title">📢 학교 소식 알림</div>
+        <ul class="content-list">
+            <li>고등학교 3학년 졸업 앨범 촬영 관련 안내문이 곧 발송될 예정입니다.</li>
+            <li>가정에 필요한 지원 사업이나 서류가 있다면 수업 방문 시 직접 전달해 드리겠습니다.</li>
+        </ul>
+    </div>
+
+    <!-- 하단 인사말 -->
+    <div class="footer">
+        "언제나 아이의 성장을 함께 응원합니다.<br>
+        문의사항은 언제든 편하게 연락 주세요!"
+    </div>
+
+    <!-- 확인 버튼 -->
+    <button class="btn-confirm" onclick="alert('확인해 주셔서 감사합니다! 수업 때 뵙겠습니다.')">
+        👍 확인했습니다
+    </button>
+</div>
+
+</body>
+</html>
